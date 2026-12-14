@@ -2,7 +2,10 @@
 
 Đồ án học phần **Thiết kế và phát triển ứng dụng Web** – Trường Đại học Hải Phòng.
 
-🌐 Xem trực tiếp: **https://website-minh-anh-13725.web.app**
+🌐 Xem trực tiếp:
+
+- GitHub Pages: **https://minhanh13725-design.github.io/website-minh-anh/**
+- Firebase Hosting: **https://website-minh-anh-13725.web.app**
 
 Website gồm 5 trang, viết bằng HTML, CSS và JavaScript thuần:
 
