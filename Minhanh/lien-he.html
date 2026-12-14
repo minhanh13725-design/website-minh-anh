@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thông tin liên hệ và form gửi lời nhắn cho Hoàng Thị Minh Anh.">
+  <meta name="author" content="Hoàng Thị Minh Anh">
+  <title>Liên hệ | Hoàng Thị Minh Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Thanh điều hướng (giống nhau ở cả 5 trang) ===== -->
+  <header class="dau-trang">
+    <div class="khung">
+      <a href="index.html" class="logo">Minh<span>Anh</span></a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="truong-thpt.html">Trường THPT</a></li>
+          <li><a href="so-thich.html">Sở thích</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <button class="nut-menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="khung mo-dau">
+      <span class="nhan">Liên hệ</span>
+      <h1>Kết nối với mình</h1>
+      <p>Nếu bạn muốn trao đổi về học tập, công việc hay đơn giản là làm quen, hãy để lại lời nhắn nhé.</p>
+    </section>
+
+    <section class="khung phan hai-cot hien-dan" style="align-items:start;">
+      <!-- ===== Thông tin liên hệ ===== -->
+      <div class="the">
+        <h2>Thông tin</h2>
+        <ul class="danh-sach-lien-he">
+          <li><span>Họ và tên</span>Hoàng Thị Minh Anh</li>
+          <li><span>Email</span><a href="mailto:minhanh13725@gmail.com">minhanh13725@gmail.com</a></li>
+          <li><span>Facebook</span><a href="https://www.facebook.com/minhanh.hoang.965/">facebook.com/minhanh.hoang.965/</a></li>
+          <li><span>Số điện thoại</span><a href="tel:+84384633216">+84 384633216</a></li>
+          <li><span>Locket</span><a href="https://www.locket.cam/minhanh13725">locket.cam/minhanh13725</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/m_anh.1375">instagram.com/m_anh.1375/</a></li>
+          <li><span>Ngày sinh</span>13/07/2005</li>
+          <li><span>Ngành học</span>Công nghệ thông tin</li>
+          <li><span>Trường</span>Trường Đại học Hải Phòng</li>
+          <li><span>Địa chỉ</span>Thành phố Hải Phòng, Việt Nam</li>
+        </ul>
+      </div>
+
+      <!-- ===== Form gửi lời nhắn ===== -->
+      <div class="the">
+        <h2>Gửi lời nhắn</h2>
+        <p class="mo-ta" style="margin-bottom:18px;">Các ô có dấu * là bắt buộc.</p>
+        <div id="thong-bao" class="thong-bao-thanh-cong" role="status"></div>
+        <form id="form-lien-he" class="form-lien-he" novalidate>
+          <div class="o-nhap">
+            <label for="hoTen">Họ và tên *</label>
+            <input type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A">
+            <p class="loi" id="loi-hoTen"></p>
+          </div>
+          <div class="o-nhap">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="ten@gmail.com">
+            <p class="loi" id="loi-email"></p>
+          </div>
+          <div class="o-nhap">
+            <label for="chuDe">Chủ đề *</label>
+            <select id="chuDe" name="chuDe">
+              <option value="">-- Chọn chủ đề --</option>
+              <option value="hoc-tap">Học tập</option>
+              <option value="cong-viec">Công việc</option>
+              <option value="lam-quen">Làm quen</option>
+              <option value="khac">Khác</option>
+            </select>
+            <p class="loi" id="loi-chuDe"></p>
+          </div>
+          <div class="o-nhap">
+            <label for="noiDung">Nội dung *</label>
+            <textarea id="noiDung" name="noiDung" placeholder="Lời nhắn của bạn..."></textarea>
+            <p class="loi" id="loi-noiDung"></p>
+          </div>
+          <button type="submit" class="nut nut-chinh">Gửi lời nhắn</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Chân trang ===== -->
+  <footer class="chan-trang">
+    <div class="khung">
+      <p>&copy; <span id="nam-hien-tai">2026</span> Hoàng Thị Minh Anh &middot; MSSV 233148201138</p>
+      <p>Đồ án học phần Thiết kế và phát triển ứng dụng Web &middot; Trường Đại học Hải Phòng</p>
+    </div>
+  </footer>
+
+  <button class="nut-len-dau" aria-label="Lên đầu trang">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

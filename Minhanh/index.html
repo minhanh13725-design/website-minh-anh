@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website cá nhân của Hoàng Thị Minh Anh, sinh viên Công nghệ thông tin, Trường Đại học Hải Phòng.">
+  <meta name="author" content="Hoàng Thị Minh Anh">
+  <title>Trang chủ | Hoàng Thị Minh Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Thanh điều hướng (giống nhau ở cả 5 trang) ===== -->
+  <header class="dau-trang">
+    <div class="khung">
+      <a href="index.html" class="logo">Minh<span>Anh</span></a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="truong-thpt.html">Trường THPT</a></li>
+          <li><a href="so-thich.html">Sở thích</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <button class="nut-menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Phần giới thiệu nhanh (hero) ===== -->
+    <section class="khung hero">
+      <div>
+        <span class="nhan">Xin chào, mình là</span>
+        <h1>Hoàng Thị Minh Anh</h1>
+        <p>Sinh viên năm cuối ngành Công nghệ thông tin tại Trường Đại học Hải Phòng.
+          Mình yêu thích công nghệ, những chuyến đi xa và khám phá những điều mới.
+          Website này là nơi mình kể về bản thân, ngôi trường cấp ba và những điều mình yêu thích.</p>
+        <div class="nhom-nut">
+          <a href="gioi-thieu.html" class="nut nut-chinh">Tìm hiểu về mình</a>
+          <a href="lien-he.html" class="nut nut-phu">Liên hệ</a>
+        </div>
+      </div>
+      <div class="anh-hero">
+        <img src="images/anh-dai-dien.jpg" alt="Ảnh đại diện của Hoàng Thị Minh Anh">
+      </div>
+    </section>
+
+    <!-- ===== Số liệu nhanh ===== -->
+    <section class="khung phan hien-dan">
+      <div class="luoi luoi-4">
+        <div class="the so-lieu"><strong>2005</strong><span>Năm sinh</span></div>
+        <div class="the so-lieu"><strong>Hải Phòng</strong><span>Quê hương</span></div>
+        <div class="the so-lieu"><strong>CNTT</strong><span>Ngành học</span></div>
+        <div class="the so-lieu"><strong>Năm 4</strong><span>Đại học Hải Phòng</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Lối vào 4 trang con ===== -->
+    <section class="khung phan hien-dan">
+      <h2>Khám phá website</h2>
+      <p class="mo-ta">Chọn một mục bên dưới để xem chi tiết.</p>
+      <div class="luoi luoi-2">
+        <a href="gioi-thieu.html" class="the the-lien-ket">
+          <span class="so">01</span>
+          <h3>Giới thiệu bản thân</h3>
+          <p>Thông tin cá nhân, hành trình học tập và những kỹ năng mình đang rèn luyện.</p>
+          <span class="xem-them">Xem trang →</span>
+        </a>
+        <a href="truong-thpt.html" class="the the-lien-ket">
+          <span class="so">02</span>
+          <h3>Trường THPT Lê Hồng Phong</h3>
+          <p>Ngôi trường gắn với ba năm tuổi học trò cùng thầy cô và bạn bè.</p>
+          <span class="xem-them">Xem trang →</span>
+        </a>
+        <a href="so-thich.html" class="the the-lien-ket">
+          <span class="so">03</span>
+          <h3>Sở thích</h3>
+          <p>Du lịch khám phá những vùng đất mới, đi cà phê và chơi game Honkai: Star Rail.</p>
+          <span class="xem-them">Xem trang →</span>
+        </a>
+        <a href="lien-he.html" class="the the-lien-ket">
+          <span class="so">04</span>
+          <h3>Liên hệ</h3>
+          <p>Gửi lời nhắn cho mình qua form liên hệ hoặc các kênh mạng xã hội.</p>
+          <span class="xem-them">Xem trang →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Câu nói yêu thích ===== -->
+    <section class="khung phan hien-dan">
+      <blockquote class="trich-dan">
+        “Mỗi ngày học thêm một điều mới, đi thêm một nơi mới – đó là cách mình lớn lên.”
+      </blockquote>
+    </section>
+  </main>
+
+  <!-- ===== Chân trang ===== -->
+  <footer class="chan-trang">
+    <div class="khung">
+      <p>&copy; <span id="nam-hien-tai">2026</span> Hoàng Thị Minh Anh &middot; MSSV 233148201138</p>
+      <p>Đồ án học phần Thiết kế và phát triển ứng dụng Web &middot; Trường Đại học Hải Phòng</p>
+    </div>
+  </footer>
+
+  <button class="nut-len-dau" aria-label="Lên đầu trang">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

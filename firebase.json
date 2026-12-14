@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "public": "Minhanh",
+    "ignore": [
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

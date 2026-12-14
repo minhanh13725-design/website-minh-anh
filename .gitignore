@@ -1,0 +1,8 @@
+# Firebase
+.firebase/
+firebase-debug.log
+# Node
+node_modules/
+# Hệ điều hành
+Thumbs.db
+.DS_Store

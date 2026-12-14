@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sở thích của Minh Anh: du lịch, đi cà phê và chơi game Honkai: Star Rail.">
+  <meta name="author" content="Hoàng Thị Minh Anh">
+  <title>Sở thích | Hoàng Thị Minh Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Thanh điều hướng (giống nhau ở cả 5 trang) ===== -->
+  <header class="dau-trang">
+    <div class="khung">
+      <a href="index.html" class="logo">Minh<span>Anh</span></a>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+          <li><a href="truong-thpt.html">Trường THPT</a></li>
+          <li><a href="so-thich.html">Sở thích</a></li>
+          <li><a href="lien-he.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <button class="nut-menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="khung mo-dau">
+      <span class="nhan">Sở thích</span>
+      <h1>Những điều mình yêu thích</h1>
+      <p>Ngoài giờ học, mình dành thời gian cho ba niềm vui lớn: du lịch, đi cà phê và chơi game.</p>
+    </section>
+
+    <!-- ===== Du lịch ===== -->
+    <section class="khung phan hai-cot hien-dan">
+      <div class="khung-anh">
+        <img src="images/du-lich.jpg" alt="Một chuyến du lịch của Minh Anh">
+      </div>
+      <div>
+        <span class="nhan">Sở thích 01</span>
+        <h2>Du lịch</h2>
+        <p>Mình thích xách ba lô lên và đi để khám phá những vùng đất mới, thưởng thức món ăn địa phương
+          và tìm hiểu văn hóa của từng nơi.</p>
+        <p>Mỗi chuyến đi giúp mình thư giãn sau những ngày học tập căng thẳng, đồng thời mở rộng tầm nhìn
+          và có thêm nhiều trải nghiệm đáng nhớ.</p>
+      </div>
+    </section>
+
+    <section class="khung phan hien-dan">
+      <h3 style="margin-bottom:14px;">Điều mình thích khi đi du lịch</h3>
+      <div class="luoi luoi-3">
+        <div class="the"><h3>Ngắm cảnh</h3><p>Biển, núi, những con phố cổ – mỗi nơi đều có vẻ đẹp riêng.</p></div>
+        <div class="the"><h3>Ẩm thực</h3><p>Thử đặc sản địa phương là phần không thể thiếu của mỗi chuyến đi.</p></div>
+        <div class="the"><h3>Lưu giữ kỷ niệm</h3><p>Chụp ảnh để lưu lại những khoảnh khắc đẹp cùng gia đình và bạn bè.</p></div>
+      </div>
+    </section>
+
+    <!-- ===== Kỷ niệm du lịch (thẻ từng chuyến đi) ===== -->
+    <section class="khung phan hien-dan" id="ky-niem-du-lich">
+      <h2>Kỷ niệm du lịch</h2>
+      <p class="mo-ta">Những chuyến đi mình muốn lưu giữ. Bấm vào ảnh để xem lớn.</p>
+
+      <div class="luoi-ky-niem" id="danh-sach-ky-niem">
+        <!-- Mỗi chuyến đi là một thẻ <article>. Muốn thêm chuyến mới: chép nguyên khối <article> này rồi sửa.
+             Muốn thêm ảnh Sa Pa: chép ảnh vào images/ rồi thêm 1 dòng <img> trong khối "anh-nho". -->
+        <article class="the-chuyen-di" data-thoi-gian="2025-09">
+          <div class="anh-chuyen-di">
+            <!-- data-video: video phát khi di chuột vào ảnh bìa (điện thoại: tự phát khi cuộn tới) -->
+            <img class="anh-bia" src="images/sapa-1.jpg" alt="Sa Pa - ảnh 1" data-video="images/sapa-4.mp4">
+            <div class="anh-nho">
+              <img src="images/sapa-2.jpg" alt="Sa Pa - ảnh 2">
+              <img src="images/sapa-3.jpg" alt="Sa Pa - ảnh 3">
+            </div>
+          </div>
+          <div class="noi-dung-chuyen-di">
+            <h3>Sa Pa</h3>
+            <p class="thong-tin-chuyen-di">Tháng 9/2025 · Đi cùng bạn bè</p>
+          </div>
+        </article>
+
+        <article class="the-chuyen-di" data-thoi-gian="2024-02">
+          <div class="anh-chuyen-di">
+            <img class="anh-bia" src="images/taxua-1.jpg" alt="Tà Xùa - ảnh 1" data-video="images/taxua.mp4">
+            <div class="anh-nho">
+              <img src="images/taxua-2.jpg" alt="Tà Xùa - ảnh 2">
+              <img src="images/taxua-3.jpg" alt="Tà Xùa - ảnh 3">
+              <img src="images/taxua-4.jpg" alt="Tà Xùa - ảnh 4">
+            </div>
+          </div>
+          <div class="noi-dung-chuyen-di">
+            <h3>Tà Xùa</h3>
+            <p class="thong-tin-chuyen-di">Tháng 2/2024 · Đi cùng bạn bè</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Xem ảnh phóng to ===== -->
+    <div class="xem-anh" id="xem-anh" hidden>
+      <button type="button" class="nut-dong" id="dong-xem-anh" aria-label="Đóng">✕</button>
+      <button type="button" class="nut-chuyen truoc" id="anh-truoc" aria-label="Ảnh trước">‹</button>
+      <figure>
+        <img id="anh-lon" src="" alt="">
+        <figcaption id="chu-thich-anh"></figcaption>
+      </figure>
+      <button type="button" class="nut-chuyen sau" id="anh-sau" aria-label="Ảnh sau">›</button>
+    </div>
+
+    <!-- ===== Đi cà phê ===== -->
+    <section class="khung phan hien-dan" id="di-ca-phe">
+      <span class="nhan">Sở thích 02</span>
+      <h2>Đi cà phê</h2>
+      <p class="mo-ta">Mình thích ghé những quán cà phê ở Hải Phòng, mỗi quán một phong cách riêng.
+        Đây là một số những quán mình đã đến và chụp lại. Bấm vào địa chỉ để mở Google Maps xem địa chỉ của từng quán nhé.</p>
+
+      <!-- Mỗi quán là một thẻ <article class="the-quan">. Thêm quán mới: chép một khối, đổi ảnh, tên, địa chỉ và link. -->
+      <div class="luoi-quan">
+        <article class="the-quan">
+          <img src="images/cafe-1.jpg" alt="Ảnh chụp tại LOCO Coffee" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>LOCO Coffee</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=LOCO+Coffee%2C+S%E1%BB%91+3+L%C3%AA+Lai%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>Số 3 Lê Lai</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-2.jpg" alt="Ảnh chụp tại Midori" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Midori</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Midori%2C+14+%C4%90i%E1%BB%87n+Bi%C3%AAn+Ph%E1%BB%A7%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>14 Điện Biên Phủ</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-3.jpg" alt="Ảnh chụp tại Tiệm Hai Đứa Mình" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Tiệm Hai Đứa Mình</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Ti%E1%BB%87m+Hai+%C4%90%E1%BB%A9a+M%C3%ACnh%2C+10+L%C6%B0%C6%A1ng+Kh%C3%A1nh+Thi%E1%BB%87n%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>10 Lương Khánh Thiện</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-4.jpg" alt="Ảnh chụp tại Unnie Bakery" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Unnie Bakery</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Unnie+Bakery%2C+BH+04-03%2C+Manhattan+11%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>BH 04-03, Manhattan 11</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-5.jpg" alt="Ảnh chụp tại Nema Milk Tea &amp; Bingsu" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Nema Milk Tea &amp; Bingsu</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Nema+Milk+Tea+%26+Bingsu%2C+391B+An+%C4%90%C3%A0%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>391B An Đà</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-6.jpg" alt="Ảnh chụp tại Sam&#x27;s Kitchen" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Sam&#x27;s Kitchen</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Sam%27s+Kitchen%2C+B16-08+Ho%C3%A0ng+Huy+Mall%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>B16-08 Hoàng Huy Mall</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-7.jpg" alt="Ảnh chụp tại Piccolo Coffee" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Piccolo Coffee</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Piccolo+Coffee%2C+36A+K%E1%BB%B3+%C4%90%E1%BB%93ng%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>36A Kỳ Đồng</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="the-quan">
+          <img src="images/cafe-8.jpg" alt="Ảnh chụp tại Secret Garden" loading="lazy">
+          <div class="noi-dung-quan">
+            <h3>Secret Garden</h3>
+            <a class="dia-chi" href="https://www.google.com/maps/search/?api=1&amp;query=Secret+Garden%2C+36%2F302+V%C4%83n+Cao%2C+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>36/302 Văn Cao</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  <!-- ===== Chân trang ===== -->
+  <footer class="chan-trang">
+    <div class="khung">
+      <p>&copy; <span id="nam-hien-tai">2026</span> Hoàng Thị Minh Anh &middot; MSSV 233148201138</p>
+      <p>Đồ án học phần Thiết kế và phát triển ứng dụng Web &middot; Trường Đại học Hải Phòng</p>
+    </div>
+  </footer>
+
+  <button class="nut-len-dau" aria-label="Lên đầu trang">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/ky-niem.js"></script>
+</body>
+</html>
