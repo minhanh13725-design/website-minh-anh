@@ -1010,3 +1010,10 @@ body.khoa-cuon {
   font-size: 0.88rem;
   color: var(--mau-chu-phu);
 }
+.anh-du-lich {
+  transition: transform 0.5s ease;
+}
+
+.anh-du-lich:hover {
+  transform: scale(1.05);
+}
